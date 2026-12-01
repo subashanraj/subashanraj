@@ -19,7 +19,7 @@ I'm Subashan Raj, Learning MERN Stack web development with full of enthusiasm fr
 
 - 💬 Ask me about self-help books self motivation fitness and coding
 
-- 📫 How to reach me: subash32926@gmail.com
+- 📫 How to reach me: subashan.ts@gmail.com
 
 - 😄 Pronouns: **He/Him**
 
